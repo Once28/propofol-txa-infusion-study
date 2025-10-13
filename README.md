@@ -21,3 +21,35 @@ We analyze electronic anesthesia records to compute dose rates, bolus frequencie
 
 ---
  
+ > **Note:**  
+> The `data/raw/` and `data/processed/` folders are tracked as empty directories (via `.gitkeep`)  
+> to preserve the folder structure, but **all data files are ignored** for privacy and size reasons.
+
+---
+
+## ⚙️ Setup
+
+**Clone the repository**
+```bash
+git clone https://github.com/Once28/propofol-txa-infusion-study.git
+cd propofol-txa-infusion-study 
+```
+
+---
+
+## 🚀 Usage
+Typical workflow:
+
+Place raw data files into data/raw/
+
+Run preprocessing scripts from src/ to generate cleaned data in data/processed/
+
+Analyze or visualize results in the notebooks/ directory
+
+---
+
+🧠 Notes
+
+Large data files (>100MB) are not committed to GitHub to comply with size limits.
+
+You can recreate or download data locally before running the scripts.
